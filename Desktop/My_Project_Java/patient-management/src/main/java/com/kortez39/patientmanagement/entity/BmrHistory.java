@@ -19,7 +19,7 @@ public class BmrHistory {
     @JoinColumn(name = "patient_id")
     private Patient patient;
 
-    private String formula; // "MIFFLIN_ST_JEOR" или "HARRIS_BENEDICT"
+    private String formula;
     private Double bmrValue;
 
     @CreationTimestamp

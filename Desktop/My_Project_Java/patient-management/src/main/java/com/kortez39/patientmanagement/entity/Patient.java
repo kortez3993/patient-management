@@ -12,7 +12,9 @@ import java.util.HashSet;
 import java.util.Set;
 
 @Entity
-@Table(name = "patients")
+@Table(name = "patients", uniqueConstraints = {
+        @UniqueConstraint(columnNames = {"first_name", "last_name", "middle_name", "birthday"})
+})
 @Data
 @NoArgsConstructor
 public class Patient {
